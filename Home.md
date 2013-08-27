@@ -1,6 +1,6 @@
 Dette projekt er en måde at implementere den danske Cookiebekendtgørelse på.
 
-```
+```javascript
   CookiePrompter.init({
     trackers:[{
             name: GoogleAnalyticsTracker,
