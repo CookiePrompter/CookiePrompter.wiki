@@ -1,4 +1,3 @@
-
 Dette projekt er en måde at implementere den danske Cookiebekendtgørelse på.
 
 ```
