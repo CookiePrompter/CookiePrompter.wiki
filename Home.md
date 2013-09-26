@@ -29,6 +29,7 @@ Dette projekt er en måde at implementere den danske Cookiebekendtgørelse på.
  * [[Aktivt Samtykke|Aktivt-samtykke]]
  * [[Slet cookies|Slet-Cookies]]
  * [[Læs mere side|Læs-mere]]
+ * [[Lav din egen tracker|Lav-din-egen-tracker]]
 
 ## Download 
 
@@ -51,14 +52,6 @@ Du skal altså gerne ende med en url til eksemplerne der hedder noget i stil med
  2. Installer grunt (http://gruntjs.com/)
  3. Byg projektet (kør grunt i root)
  4. Der er nu genereret en fil, du skal bruge: /deploy/cookieprompter.js
-
-
-## Lav din egen tracker
-Det er nemt at tilføje din egen tracker til CookiePrompter, så du kan få dine egne cookies og javascripts ind under CookiePrompter styring.
-
-Du skal lave et enkelt JavaScript modul, der har en injectCode og en eraseCookie funktion, og så vil CookiePrompter kalde disse funktioner på passende tidspunkter.
-
-Du kan tage udgangspunkt i en af de eksisterende trackere her: https://github.com/CookiePrompter/CookiePrompter/tree/master/src
 
 ## Bidrag til CookiePrompter
 Hvis du gerne vil bidrage til CookiePrompter, kan du sende en Pull Request.
