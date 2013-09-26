@@ -19,7 +19,7 @@ Dette projekt er en måde at implementere den danske Cookiebekendtgørelse på.
  
 ### Download 
 
-De seneste releases kan du [finde her](/releases/)
+De seneste releases kan du [finde her](releases)
 
 ### Sådan builder du filen
 
