@@ -9,4 +9,4 @@ Hvis man ønsker at vise prompten og ikke sætte tracking cookies før brugeren 
     }); 
 ```
 
-textAccept og textDontAccept er de to eksplicitte valgmuligheder brugeren præsenteres for.
+`textAccept` og `textDontAccept` er de to eksplicitte valgmuligheder brugeren præsenteres for.
