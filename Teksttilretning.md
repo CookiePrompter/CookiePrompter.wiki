@@ -1,4 +1,6 @@
+Teksten kan justeres til en vis grad ved at erstatte en række tekstnøgler.
 
+Tekstnøglerne bruges i options-objeket når man initialiserer CookiePrompter, på samme måde som andre options:
 
 ```javascript
 CookiePrompter.init({
