@@ -28,6 +28,7 @@ Dette projekt er en måde at implementere den danske Cookiebekendtgørelse på.
  * [[Log til JavaScript konsollen|Log-til-javascript-konsol]]
  * [[Aktivt Samtykke|Aktivt-samtykke]]
  * [[Slet cookies|Slet-Cookies]]
+ * [[Læs mere side|Læs-mere]]
 
 ## Download 
 
