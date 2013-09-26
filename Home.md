@@ -18,8 +18,15 @@ Dette projekt er en måde at implementere den danske Cookiebekendtgørelse på.
  * Netminers  
  * Gemius - [[eksempel|GemiusTracker]]
 
+### Udseende
 
+ * [[Styling||Styling-Af-Prompt]]
+ * [[Tekst|Teksttilretning]]
 
+### Opførsel
+ * [[Tracking af landing page|TrackLandingPage]]
+ * [[Aktivt Samtykke|Aktivt-samtykke]]
+ * [[Slet cookies|Slet-Cookies]]
 
 ## Download 
 
