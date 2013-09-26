@@ -13,9 +13,9 @@ Dette projekt er en måde at implementere den danske Cookiebekendtgørelse på.
 ### Understøttede tredjeparts trackere
 
  * Google Analytics - [[eksempel|GoogleAnalyticsTracker]]
- * SiteImprove - [eksempel](SiteImproveTracker)
- * Netminers - [eksempel](NetminersTracker)
- * Gemius - [eksempel](GemiusTracker)
+ * SiteImprove  
+ * Netminers  
+ * Gemius - [[eksempel|GemiusTracker]]
  
 
 ### Sådan builder du filen
