@@ -1,25 +1,5 @@
-Hvis du ikke er tilfreds med default styling, kan du selv angive en cssklasse, som containeren skal have
+Dette er default markup genereret af CookiePrompter:
 
-```javascript
-CookiePrompter.init({
-       trackers:[],
-       styling: {
-           cssclass:'minegenklasse'
-       }
-    });
-```
-
-
-_Eller _du kan angive hvilken inline style du vil have på containeren:
-
-```javascript
-CookiePrompter.init({
-       trackers:[],
-       styling: {
-            inlinestyle:'border:5px solid red;padding:30px;'
-        }
-    });
-```
 
 Det genererede markup ser sådan her ud:
 ```html
@@ -33,4 +13,28 @@ Det genererede markup ser sådan her ud:
 		</div>
 	</div>
 </div>
+```
+
+Hvis du ikke er tilfreds med default styling, kan du selv angive en cssklasse, som eksCookiePrompt skal have
+
+```javascript
+CookiePrompter.init({
+       trackers:[],
+       styling: {
+           cssclass:'minegenklasse'
+       }
+    });
+```
+
+
+_Eller _du kan angive hvilken inline style du vil have på eksCookiePrompt og eksCookiePromptInner:
+
+```javascript
+CookiePrompter.init({
+       trackers:[],
+       styling: {
+            inlinestyle:'border:5px solid red;padding:30px;',
+            'inlinestyleInner': 'max-width:300px;background:pink'
+        }
+    });
 ```
