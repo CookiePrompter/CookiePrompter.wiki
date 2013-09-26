@@ -23,8 +23,9 @@ Dette projekt er en måde at implementere den danske Cookiebekendtgørelse på.
  * [[Styling|Styling-Af-Prompt]]
  * [[Tekst|Teksttilretning]]
 
-### Opførsel
+### Diverse
  * [[Tracking af landing page|TrackLandingPage]]
+ * [[Log til JavaScript konsollen|Log-til-javascript-konsol]]
  * [[Aktivt Samtykke|Aktivt-samtykke]]
  * [[Slet cookies|Slet-Cookies]]
 
