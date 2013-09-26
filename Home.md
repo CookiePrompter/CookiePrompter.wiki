@@ -17,6 +17,9 @@ Dette projekt er en måde at implementere den danske Cookiebekendtgørelse på.
  * Netminers  
  * Gemius - [[eksempel|GemiusTracker]]
  
+### Download 
+
+De seneste releases kan du [finde her](/releases/)
 
 ### Sådan builder du filen
 
