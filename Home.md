@@ -24,6 +24,14 @@ De seneste releases kan du [finde her](tree/master/releases)
 Hvis du vil se, hvad der er ændret undervejs er der også [[Release notes|Release-Notes]]
 Alle releases har også fået et release tag i sourcen.
 
+### Eksempler
+Hvis du cloner repositoriet og starter en webserver i roden, ligger der nogle samples der kan afvikles under [/samples](/tree/master/samples).
+
+Bemærk at det er vigtigt at du starter webserveren i root folderen af repositoriet og altså ikke i `/samples` mappen.
+
+Du skal altså gerne ende med en url til eksemplerne der hedder noget i stil med http://localhost:8080/samples
+
+
 ### Sådan builder du filen
 
  1. Hent projektet.
