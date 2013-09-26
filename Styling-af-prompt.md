@@ -15,7 +15,7 @@ Det genererede markup ser sådan her ud:
 </div>
 ```
 
-Hvis du ikke er tilfreds med default styling, kan du selv angive en cssklasse, som eksCookiePrompt skal have
+Hvis du ikke er tilfreds med default styling, kan du selv angive en cssklasse, som `eksCookiePrompt` skal have
 
 ```javascript
 CookiePrompter.init({
@@ -27,7 +27,7 @@ CookiePrompter.init({
 ```
 
 
-_Eller _du kan angive hvilken inline style du vil have på eksCookiePrompt og eksCookiePromptInner:
+_Eller _du kan angive hvilken inline style du vil have på `eksCookiePrompt` og `eksCookiePromptInner`:
 
 ```javascript
 CookiePrompter.init({
