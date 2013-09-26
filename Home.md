@@ -20,7 +20,7 @@ Dette projekt er en måde at implementere den danske Cookiebekendtgørelse på.
 
 ### Udseende
 
- * [[Styling||Styling-Af-Prompt]]
+ * [[Styling||StylingAfPrompt]]
  * [[Tekst|Teksttilretning]]
 
 ### Opførsel
