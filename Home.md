@@ -22,6 +22,7 @@ Dette projekt er en måde at implementere den danske Cookiebekendtgørelse på.
 De seneste releases kan du [finde her](tree/master/releases)
 
 Hvis du vil se, hvad der er ændret undervejs er der også [[Release notes|Release-Notes]]
+Alle releases har også fået et release tag i sourcen.
 
 ### Sådan builder du filen
 
