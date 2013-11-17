@@ -15,7 +15,7 @@ Dette projekt er en måde at implementere den danske Cookiebekendtgørelse på.
 
  * Google Analytics - [[eksempel|GoogleAnalyticsTracker]]
  * SiteImprove - [[eksempel|SiteImproveTracker]]  
- * Netminers  
+ * Netminers - [[eksempel|NetMinersTracker]]
  * Gemius - [[eksempel|GemiusTracker]]
 
 ### Udseende
