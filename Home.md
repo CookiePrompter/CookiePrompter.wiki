@@ -29,7 +29,7 @@ Hvis du vil bruge CookiePrompter på dit website, kan du finde al dokumentation 
 
 ## Download 
 
-De seneste releases kan du [finde her](tree/master/releases)
+De seneste releases kan du [finde her](https://github.com/CookiePrompter/CookiePrompter/releases)
 
 Hvis du vil se, hvad der er ændret undervejs er der også [[Release notes|Release-Notes]]
 Alle releases har også fået et release tag i sourcen.
