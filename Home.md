@@ -7,9 +7,9 @@ Erhvervsstyrelsen har besluttet at udgive CookiePrompter som Open Source, og den
 Hvis du vil bruge CookiePrompter på dit website, kan du finde al dokumentation her i wikien
 
 ### Hvem bruger CookiePrompter
- * Erhvervsstyrelsen.dk
- * virk.dk
- * sundhedsstyrelsen.dk
+ * [Erhvervsstyrelsen.dk](http://erst.dk)
+ * [virk.dk](http://virk.dk)
+ * [sundhedsstyrelsen.dk](http://sst.dk)
 
 
 ## Konfiguration
