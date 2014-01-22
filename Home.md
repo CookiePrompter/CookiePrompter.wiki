@@ -1,23 +1,13 @@
-For at kunne leve op til cookie-bekendtgørelsen, skal brugere have mulighed for at fravælge cookies, når de besøger hjemmesider. CookiePrompter er et genbrugeligt værktøj til at løse dette problem.
+Hvis en hjemmeside skal leve op til cookiebekendtgørelsen, skal brugere, som besøger hjemmesiden, have information og acceptere cookies inden man må sætte eller læse cookies. CookiePrompter er et værktøj til at håndtere information og accept.
 
-Projektet er primært lavet til at lade brugerne selv afgøre, om de vil acceptere 3. parts cookies - primært cookies fra statistikværktøjer - men det kan konfigureres og udvides både i forhold til design og funktionalitet.
+CookiePrompter er oprindeligt lavet til Erhvervsstyrelsen, for at håndtere cookies fra statistikværktøjer.  Men værktøjet kan konfigureres og udvides både i forhold til design og funktionalitet – f.eks. til at håndtere flere cookies.
 
-CookiePrompter er Open Source og licenseret med MIT Permissive License
+Erhvervsstyrelsen har besluttet at udgive CookiePrompter som Open Source, og den er licenseret med MIT Permissive License.
 
 Hvis du vil bruge CookiePrompter på dit website, kan du finde al dokumentation her i wikien
 
-```javascript
-  CookiePrompter.init({
-    trackers:[{
-            name: GoogleAnalyticsTracker,
-            config:{account: 'UA-xxxxxxx-4'}
-        }],
-    readMoreUrl: '/home/about'
-  });
-```
-
 ## Konfiguration
-### Understøttede tredjeparts trackere
+### Understøttede statistiksystemer
 
  * Google Analytics - [[eksempel|GoogleAnalyticsTracker]]
  * SiteImprove - [[eksempel|SiteImproveTracker]]  
