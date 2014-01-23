@@ -17,7 +17,8 @@ Hvis du vil bruge CookiePrompter på dit website, kan du finde al dokumentation 
 ## Installation og Konfiguration
 
 Scriptet skal indsættes nederst på din side, lige før </body>-tagget
-``
+
+```javascript
 <script src="/Scripts/CookiePrompter-1.1.9.js"></script>
   <script>
     CookiePrompter.init({
@@ -26,7 +27,7 @@ Scriptet skal indsættes nederst på din side, lige før </body>-tagget
     });
 </script>
 </body>
-``
+```
 
 ### Understøttede statistiksystemer
 
