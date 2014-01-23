@@ -19,14 +19,14 @@ Hvis du vil bruge CookiePrompter på dit website, kan du finde al dokumentation 
 Scriptet skal indsættes nederst på din side, lige før &lt;/body>-tagget
 
 ```javascript
-&lt;script src="/Scripts/CookiePrompter-1.1.9.js">&lt;/script>
-  &lt;script>
+<script src="/Scripts/CookiePrompter-1.1.9.js"></script>
+  <script>
     CookiePrompter.init({
         analyticsaccount: 'UA-xxxxxxx-4',
         readMoreUrl: '/home/about'
     });
-&lt;/script>
-&lt;/body>
+</script>
+</body>
 
 ```
 
