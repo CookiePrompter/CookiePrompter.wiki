@@ -18,7 +18,7 @@ Hvis du vil bruge CookiePrompter på dit website, kan du finde al dokumentation 
 
 Scriptet skal indsættes nederst på din side, lige før &lt;/body>-tagget
 
-```javascript
+```html
 <script src="/Scripts/CookiePrompter-1.1.9.js"></script>
   <script>
     CookiePrompter.init({
