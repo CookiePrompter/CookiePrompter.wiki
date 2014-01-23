@@ -16,17 +16,18 @@ Hvis du vil bruge CookiePrompter på dit website, kan du finde al dokumentation 
 
 ## Installation og Konfiguration
 
-Scriptet skal indsættes nederst på din side, lige før </body>-tagget
+Scriptet skal indsættes nederst på din side, lige før &lt;/body>-tagget
 
 ```javascript
-<script src="/Scripts/CookiePrompter-1.1.9.js"></script>
-  <script>
+&lt;script src="/Scripts/CookiePrompter-1.1.9.js">&lt;/script>
+  &lt;script>
     CookiePrompter.init({
         analyticsaccount: 'UA-xxxxxxx-4',
         readMoreUrl: '/home/about'
     });
-</script>
-</body>
+&lt;/script>
+&lt;/body>
+
 ```
 
 ### Understøttede statistiksystemer
