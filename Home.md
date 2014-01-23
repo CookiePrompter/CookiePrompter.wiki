@@ -26,7 +26,12 @@ Scriptet skal indsættes nederst på din side, lige før &lt;/body>-tagget.
 <!-- her initialiseres CookiePrompter scriptet med konfigurationsblokken -->
 <script>
     CookiePrompter.init({
-        analyticsaccount: 'UA-xxxxxxx-4',
+        trackers:[{
+                name: GoogleAnalyticsTracker,
+                config:{
+                    account: 'UA-xxxxxxx-4'
+                }
+        }],
         readMoreUrl: '/home/about'
     });
 </script>
@@ -47,7 +52,6 @@ Scriptet skal indsættes nederst på din side, lige før &lt;/body>-tagget.
  * [[Tekst|Teksttilretning]]
 
 ### Diverse
- * [[Tracking af landing page|TrackLandingPage]]
  * [[Log til JavaScript konsollen|Log-til-javascript-konsol]]
  * [[Aktivt Samtykke|Aktivt-samtykke]]
  * [[Slet cookies|Slet-Cookies]]
