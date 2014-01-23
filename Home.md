@@ -12,7 +12,22 @@ Hvis du vil bruge CookiePrompter på dit website, kan du finde al dokumentation 
  * [sundhedsstyrelsen.dk](http://sst.dk)
 
 
-## Konfiguration
+
+
+## Installation og Konfiguration
+
+Scriptet skal indsættes nederst på din side, lige før </body>-tagget
+``
+<script src="/Scripts/CookiePrompter-1.1.9.js"></script>
+  <script>
+    CookiePrompter.init({
+        analyticsaccount: 'UA-xxxxxxx-4',
+        readMoreUrl: '/home/about'
+    });
+</script>
+</body>
+``
+
 ### Understøttede statistiksystemer
 
  * Google Analytics - [[eksempel|GoogleAnalyticsTracker]]
