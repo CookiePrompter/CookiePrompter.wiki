@@ -52,6 +52,7 @@ Scriptet skal indsættes nederst på din side, lige før &lt;/body>-tagget.
  * [[Tekst|Teksttilretning]]
 
 ### Diverse
+ * [[Sæt levetid på cookie|Cookie-Expiry]]
  * [[Log til JavaScript konsollen|Log-til-javascript-konsol]]
  * [[Aktivt Samtykke|Aktivt-samtykke]]
  * [[Slet cookies|Slet-Cookies]]
