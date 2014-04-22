@@ -74,12 +74,18 @@ Bemærk at det er vigtigt at du starter webserveren i root folderen af repositor
 Du skal altså gerne ende med en url til eksemplerne der hedder noget i stil med http://localhost:8080/samples
 
 
-## Sådan builder du filen
+## Sådan builder du filen 
+
+
+Hvis du er udvikler og vil lave tilrettelser i CookiePrompter har du brug for at builde projektet.
+Buildprocessen afvikler unittests og sætter alle JavaScript-filerne sammen til en enkelt fil og laver desuden en minified udgave af det.
 
  1. Hent projektet.
  2. Installer grunt (http://gruntjs.com/)
  3. Byg projektet (kør grunt i root)
  4. Der er nu genereret en fil, du skal bruge: /deploy/cookieprompter.js
+
+Hvis du kun skal anvende CookiePrompter på dit site, har du ikke brug for at builde projektet.
 
 ## Bidrag til CookiePrompter
 Hvis du gerne vil bidrage til CookiePrompter, kan du sende en Pull Request.
