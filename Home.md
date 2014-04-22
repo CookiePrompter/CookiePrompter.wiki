@@ -52,7 +52,7 @@ Scriptet skal indsættes nederst på din side, lige før &lt;/body>-tagget.
  * [[Tekst|Teksttilretning]]
 
 ### Diverse
- * [[Brug af flere trackers på samme tid|MultipleTrackers]
+ * [[Brug af flere trackers på samme tid|MultipleTrackers]]
  * [[Sæt levetid på cookie|Cookie-Expiry]]
  * [[Log til JavaScript konsollen|Log-til-javascript-konsol]]
  * [[Aktivt Samtykke|Aktivt-samtykke]]
