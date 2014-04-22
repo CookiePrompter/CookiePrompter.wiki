@@ -4,7 +4,6 @@ Herunder eksempel på brug af både Google Analytics og NetMiners
 ```javascript
 
 CookiePrompter.init({
-   iframeParent: "*",
     trackers: [
         {
             name: NetMinersTracker,
