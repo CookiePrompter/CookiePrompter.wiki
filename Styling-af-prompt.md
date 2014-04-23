@@ -1,7 +1,5 @@
 Dette er default markup genereret af CookiePrompter:
 
-
-Det genererede markup ser sådan her ud:
 ```html
 <div class="eksCookieContainer">
 	<div style="border-bottom:2px solid #000;padding: 12px 20px 0 20px;margin-bottom:12px;" id="eksCookiePrompt">
@@ -15,7 +13,9 @@ Det genererede markup ser sådan her ud:
 </div>
 ```
 
-Hvis du ikke er tilfreds med default styling, kan du selv angive en cssklasse, som `eksCookiePrompt` skal have
+Denne blok indsættes dynamisk som det første element efter &lt;body&gt;-tagget og prompten vil blive vist i toppen af siden. 
+
+Hvis du ikke er tilfreds med standardvisningen og styling, kan du selv angive en cssklasse, som `eksCookiePrompt` skal have
 
 ```javascript
 CookiePrompter.init({
@@ -27,7 +27,7 @@ CookiePrompter.init({
 ```
 
 
-_Eller _du kan angive hvilken inline style du vil have på `eksCookiePrompt` og `eksCookiePromptInner`:
+Eller du kan angive hvilken inline style du vil have på `eksCookiePrompt` og `eksCookiePromptInner`:
 
 ```javascript
 CookiePrompter.init({
