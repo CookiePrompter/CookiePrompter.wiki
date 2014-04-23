@@ -15,7 +15,7 @@ CookiePrompter.init({
                         ['_setAllowLinker', true],
                         ['_gat._anonymizeIp'],
                         ['_setDomainName', document.location.hostname.replace('www.', '')]
-                    ],
+                    ]
             }
         }],
         readMoreUrl: '/home/about'
