@@ -41,7 +41,8 @@ Scriptet skal indsættes nederst på din side, lige før &lt;/body>-tagget.
 
 ### Understøttede statistiksystemer
 
- * Google Analytics - [[eksempel|GoogleAnalyticsTracker]]
+ * Google Analytics "classic" (ga.js) - [[eksempel|GoogleAnalyticsTracker]]
+ * Google Analytics Universal Tracker  - [[eksempel|GoogleAnalyticsUniversalTracker]]
  * SiteImprove - [[eksempel|SiteImproveTracker]]  
  * Netminers - [[eksempel|NetMinersTracker]]
  * Gemius - [[eksempel|GemiusTracker]]
