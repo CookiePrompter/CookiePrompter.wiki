@@ -4,7 +4,7 @@ Gøres ved at tilføje dette til konfigurationsobjektet:
 
     CookiePrompter.init({
         showOKbutton: true,
-        textOKbutton: 'yes sir!'           // hvis dette udelades defaultes til 'OK'  
+        textOKbutton: 'yes sir!'   // hvis dette udelades defaultes til 'OK'  
     });
 
 
