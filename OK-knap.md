@@ -1,6 +1,7 @@
- Man kan konfigurere en OK knap, der matcher de-facto standarden for cookie-promptere derude: det skal være muligt at trykke "ok" på et cookiebanner, så det forsvinder.
+Man kan konfigurere en OK knap, der matcher de-facto standarden for cookie-promptere derude: det skal være muligt at trykke "ok" på et cookiebanner, så det forsvinder.
 
 Gøres ved at tilføje dette til konfigurationsobjektet:
+
     CookiePrompter.init({
         showOKbutton: true,
         textOKbutton: 'yes sir!'           // hvis dette udelades defaultes til 'OK'  
