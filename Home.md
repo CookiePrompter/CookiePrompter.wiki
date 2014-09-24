@@ -57,6 +57,7 @@ Scriptet skal indsættes nederst på din side, lige før &lt;/body>-tagget.
  * [[Sæt levetid på cookie|Cookie-Expiry]]
  * [[Log til JavaScript konsollen|Log-til-javascript-konsol]]
  * [[Aktivt Samtykke|Aktivt-samtykke]]
+ * [[OK Knap|OK-knap]]
  * [[Slet cookies|Slet-Cookies]]
  * [[Læs mere side|Læs-mere]]
  * [[Lav din egen tracker|Lav-din-egen-tracker]]
