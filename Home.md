@@ -56,8 +56,6 @@ Scriptet skal indsættes nederst på din side, lige før &lt;/body>-tagget.
  * [[Brug af flere trackers på samme tid|Brug-flere-trackere-samtidigt]]
  * [[Sæt levetid på cookie|Cookie-Expiry]]
  * [[Log til JavaScript konsollen|Log-til-javascript-konsol]]
- * [[Aktivt Samtykke|Aktivt-samtykke]]
- * [[OK Knap|OK-knap]]
  * [[Slet cookies|Slet-Cookies]]
  * [[Læs mere side|Læs-mere]]
  * [[Lav din egen tracker|Lav-din-egen-tracker]]
@@ -85,11 +83,12 @@ Hvis du er udvikler og vil lave tilrettelser i CookiePrompter har du brug for at
 Buildprocessen afvikler unittests og sætter alle JavaScript-filerne sammen til en enkelt fil og laver desuden en minified udgave af det.
 
  1. Hent projektet.
- 2. Installer grunt (http://gruntjs.com/)
+ 2. Installer node.js og grunt (http://gruntjs.com/)
  3. Byg projektet (kør grunt i root)
- 4. Der er nu genereret en fil, du skal bruge: /deploy/cookieprompter.js
+ 4. Der bliver nu kørt unittest på projektet.
+ 5. Hvis alt går godt, bliver der genereret en fil, du skal bruge: /deploy/cookieprompter.js
 
-Hvis du kun skal anvende CookiePrompter på dit site, har du ikke brug for at builde projektet.
+Hvis du kun skal anvende CookiePrompter som det er på dit site, har du ikke brug for at builde projektet, men kan tage en version fra Releases.
 
 ## Bidrag til CookiePrompter
 Hvis du gerne vil bidrage til CookiePrompter, kan du sende en Pull Request.
