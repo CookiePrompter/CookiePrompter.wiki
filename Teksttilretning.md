@@ -12,6 +12,6 @@ CookiePrompter.init({
         textblock2: 'Vi gemmer dog en cookie for at huske dit nej. Ellers skal du slå det helt fra i din browser. Men så kan du også forvente at der er en helt masse andre ting på nettet, der går i stykker...',
         textReadMore: 'Læs mere om vores brug af cookies',
         textAccept: 'OK', // teksten på OK-knappen
-        textDontAccept: 'Nejtak' // hvis denne sættes til '' vises kun ok-knappen
+        textDontAccept: 'Nejtak' // teksten på afvis-knappen
     });
 ```
