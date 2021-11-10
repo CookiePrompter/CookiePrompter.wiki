@@ -83,8 +83,8 @@ Hvis du er udvikler og vil lave tilrettelser i CookiePrompter har du brug for at
 Buildprocessen afvikler unittests og sætter alle JavaScript-filerne sammen til en enkelt fil og laver desuden en minified udgave af det.
 
  1. Hent projektet.
- 2. Installer node.js og grunt (http://gruntjs.com/)
- 3. Byg projektet (kør grunt i root)
+ 2. Installer node.js
+ 3. Byg projektet (`npm run build`)
  4. Der bliver nu kørt unittest på projektet.
  5. Hvis alt går godt, bliver der genereret en fil, du skal bruge: /deploy/cookieprompter.js
 
